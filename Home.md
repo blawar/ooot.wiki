@@ -7,7 +7,7 @@ Welcome to the ooot wiki!
 This page will have links to compiling and other resources.
 
 
-[Compiling-OOT](https://github.com/blawar/ooot/wiki/Compiling-OOT)
+[Compiling OOT](https://github.com/blawar/ooot/wiki/Compiling-OOT)
 
 [Contributers](https://github.com/blawar/ooot/wiki/Contributers)
 
