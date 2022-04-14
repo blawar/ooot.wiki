@@ -22,38 +22,65 @@ If you are using the EUR PAL 1.0 retail rom,
 
 make sure baserom_original.z64 or baserom_original.n64 is inside the correct folder as shown below:
 `\ooot\roms\PAL_1.0\` 
+
+![rom pal](https://user-images.githubusercontent.com/84041391/163308550-bc9afea2-ce38-4021-bafc-2a83c63d9b85.png)
+
+
 iF the roms hash is not correct it won't extract the assets and continue. `"hash_md5": ["c02c1d79679f7ceb9a3bde55fff8aa13"] `
 
 Open git Bash or command prompt and type:
 ``git clone --recursive https://github.com/blawar/ooot.git``
 
-after it's done type `cd ooot` and if you have the rom placed in this location `\ooot\roms\PAL_1.0\`
+![git clone](https://user-images.githubusercontent.com/84041391/163308082-4af59ab6-4956-405e-96a3-63b6407b32be.png)
+
+
+after it's done type `cd ooot` 
+
+![cd ooot](https://user-images.githubusercontent.com/84041391/163308108-2c0bb792-9535-41b3-acd1-942730183f3e.png)
 
 run this command next to extract the assets from the rom. (baserom_original.z64 must exist in the directory `\ooot\roms\PAL_1.0\`)
+
+![pal](https://user-images.githubusercontent.com/84041391/163309103-8936c210-5532-45ab-b3f1-f3f21b04f1f7.png)
 
 ```
 python setup.py -b PAL_1.0
 ```
 
 ### EUR Masterquest Debug ROM
-If you are using the EUR Master Quest Debug rom.
+if you are using the EUR Master Quest Debug rom.
 
 make sure baserom_original.z64 or baserom_original.n64 is inside the correct folder as shown below:
 `\ooot\roms\EUR_MQD\`
 
+![rom mq](https://user-images.githubusercontent.com/84041391/163308745-19d57f25-8ec7-45fb-9874-c0ddd865c50f.png)
+
+
 if the roms hash is not correct it won't extract the assets and continue. `"hash_md5": ["f0b7f35375f9cc8ca1b2d59d78e35405", "8ca71e87de4ce5e9f6ec916202a623e9"`
 
 Open git Bash or command prompt and type:
+
 ``git clone --recursive https://github.com/blawar/ooot.git``
 
-after it's done type `cd ooot` and if you have the rom placed in this location `\ooot\roms\EUR_MQD\`
+![git clone](https://user-images.githubusercontent.com/84041391/163308776-13aa98c0-7e5a-4e00-9b2c-4c44e67ecc89.png)
+
+after it's done type `cd ooot` 
+
+![cd ooot](https://user-images.githubusercontent.com/84041391/163308819-37bec5b7-1b30-4964-bacf-6213d45a4c01.png)
 
 run this command next to extract the assets from the rom. (baserom_original.z64 must exist in the directory `\ooot\roms\EUR_MQD\`)
+
+![mq](https://user-images.githubusercontent.com/84041391/163309044-3956df29-5e0c-4325-8d53-c9009199ebd5.png)
+
 ```
 python setup.py -b EUR_MQD
 ```
 
-Open `OOT.sln`, you will find this in `\ooot\vs` make sure `Debug - Win32** or **Release - Win32` is selected, then hit build.
+Open `OOT.sln`, you will find this in `\ooot\vs` 
+![sln](https://user-images.githubusercontent.com/84041391/163309469-165d0695-bbac-4838-ab1e-c09b29ccfb8f.png)
+
+
+
+make sure `Debug - Win32** or **Release - Win32` is selected, then hit build.
 
 Once the build completes, press F5 to start it if you are testing code but if you are compiling to play right click `oot` on the side and click build.
 
@@ -66,8 +93,6 @@ Once the build completes, press F5 to start it if you are testing code but if yo
 `git submodule update --init --recursive`
 
 `python setup.py -c -b PAL_1.0 -f 60`
-
-`python setup.py -c -b EUR_MQD -f 60`
 
 ## How to update local repo
 
@@ -89,6 +114,8 @@ if you are running the 20FPS type:
 
 and Open `OOT.sln`, you will find this in `\ooot\vs` make sure `Debug - Win32** or **Release - Win32` is selected, then hit build.
 
+![release](https://user-images.githubusercontent.com/84041391/163309769-b4573b11-4650-4563-90a3-56cfef390206.png)
+![debug](https://user-images.githubusercontent.com/84041391/163309770-859ea356-345a-4e6e-871c-3ffceba7c36a.png)
 
 
 ### macOS
