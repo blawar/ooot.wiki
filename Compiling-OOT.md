@@ -92,7 +92,7 @@ Once the build completes, press F5 to start it if you are testing code but if yo
 
 `git submodule update --init --recursive`
 
-`python setup.py -c -b PAL_1.0 -f 60`
+`python setup.py -b PAL_1.0`
 
 ## How to update local repo
 
@@ -101,12 +101,6 @@ open git bash type:
 `cd ooot`
 
 `git pull`
-
-if you are running 60FPS dev branch type:
-
-`python setup.py -c -b PAL_1.0 -f 60`
-
-if you are running the 20FPS type:
 
 `python setup.py -b PAL_1.0`
 
