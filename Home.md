@@ -6,3 +6,13 @@ Welcome to the ooot wiki!
 
 This page will have links to compiling and other resources.
 
+
+[Compiling-OOT](https://github.com/blawar/ooot/wiki/Compiling-OOT)
+
+[Contributers](https://github.com/blawar/ooot/wiki/Contributers)
+
+[Discord for support](https://github.com/blawar/ooot/wiki/Discord-for-support)
+
+[Features](https://github.com/blawar/ooot/wiki/Features)
+
+[License](https://github.com/blawar/ooot/wiki/License)
