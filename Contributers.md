@@ -1,0 +1,1 @@
+The current main contributor's of this project are [blawar](https://github.com/blawar) and [DaMarkov](https://github.com/damarkov)
