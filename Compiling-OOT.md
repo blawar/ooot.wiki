@@ -67,6 +67,8 @@ Once the build completes, press F5 to start it if you are testing code but if yo
 
 `python setup.py -c -b PAL_1.0 -f 60`
 
+`python setup.py -c -b EUR_MQD -f 60`
+
 ## How to update local repo
 
 open git bash type:
