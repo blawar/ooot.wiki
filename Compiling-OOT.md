@@ -2,6 +2,8 @@
 
 ### Windows and Required Programs
 
+Step one install all required Programs below
+
 [Python 3.10](https://www.python.org/downloads/) **Add to path during the install**
 
 ![68747470733a2f2f692e696d6775722e636f6d2f4544326c5139512e706e67](https://user-images.githubusercontent.com/84041391/163289314-75bf3467-9506-4df6-bdf8-ece6a7114792.png)
@@ -16,6 +18,8 @@
 **Visual Studio 2019+ is the only currently supported build environment, and only the 32-bit X86/WIN32 build**
 
 You must use the ZAPD that is included with this repository, and not the main branch as it is modified.
+
+Step 2 Follow what is below!
 
 ### PAL 1.0 RETAIL ROM
 If you are using the EUR PAL 1.0 retail rom,
