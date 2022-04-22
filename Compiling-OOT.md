@@ -1,3 +1,7 @@
+## How to Acquire the ROM needed
+
+You must get that on your own and please do not ask for that in the discord due to discord's TOS.
+
 [MattsCreative](http://www.youtube.com/channel/UCzoVL1aVjec7YKPeG59xKFg) has a great video tutorial on how to compile this project here: <https://youtu.be/swv1Tv-kjsU> and Compiling the dev branch to enable 30-120fps here https://www.youtube.com/watch?v=khiLvG3psPM
 
 ### Windows and Required Programs
