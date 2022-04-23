@@ -14,3 +14,5 @@ This page will have links to compiling and other resources.
 [Discord for support](https://github.com/blawar/ooot/wiki/Discord-for-support)
 
 [Features](https://github.com/blawar/ooot/wiki/Features)
+
+[FAQ](https://github.com/blawar/ooot/wiki/FAQ)
