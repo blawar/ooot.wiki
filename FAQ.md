@@ -38,6 +38,12 @@ Pressing `F9`
 This project uses SDL2 which has support for all current controllers such as:
 `PS4` `PS5` `Xbox 360` `Xbox one` and the new Xbox controllers
 it also supports `Switch Pro` controllers and `joycons` and more
+
+Controller mapping takes place in the pause menu of the game 
+
+![image](https://user-images.githubusercontent.com/84041391/164865890-c94518f5-5990-4642-a8be-718407fc78d9.png)
+
+
 So plug and play!
 
 ## Why are some animations in 30FPS+ to Fast?
