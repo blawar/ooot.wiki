@@ -47,6 +47,8 @@ The more bugs you find the more we fix so join the [Discord ](https://github.com
 
 ## How to use HD texture pack from OOT reloaded
 
+HD textures site for updates [OOT Reloaded](https://evilgames.eu/texture-packs/oot-reloaded.htm)
+
 First you download either the 4k texture pack [Here](https://evilgames.eu/texture-packs/files/oot-reloaded-v10.2.0-uhts.7z) 
 
 Or 1080p pack [here ](https://evilgames.eu/texture-packs/files/oot-reloaded-v10.2.0-uhts-1080p.7z)
