@@ -44,3 +44,21 @@ So plug and play!
 This is due to the game timers and we are going through everything to make it work for all FPS modes
 so if you find an issue please report it as show above in where to report bugs.
 The more bugs you find the more we fix so join the [Discord ](https://github.com/blawar/ooot/wiki/Discord-for-support) and help out.
+
+## How to use HD texture pack from OOT reloaded
+
+First you download either the 4k texture pack [Here](https://evilgames.eu/texture-packs/files/oot-reloaded-v10.2.0-uhts.7z) 
+
+Or 1080p pack [here ](https://evilgames.eu/texture-packs/files/oot-reloaded-v10.2.0-uhts-1080p.7z)
+
+Mobile 1080p pack [Here ](https://evilgames.eu/texture-packs/files/oot-reloaded-v10.2.0-chts.zip)
+
+next you unzip and take the `.HTS` and place it next to oot.exe
+
+![image](https://user-images.githubusercontent.com/84041391/164864500-3681c032-d98e-4be9-b118-1e1f242bea94.png)
+
+some minor issues are : 
+
+`The sky does not render fully`
+
+`Some textures do not render fully `
