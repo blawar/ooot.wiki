@@ -20,8 +20,8 @@ Please be very detailed and included images and videos if possible.
 To be as accurate as possible to the game while also adding [Features](https://github.com/blawar/ooot/wiki/Features) that can improve the game.
 We will not add Features without fixing every bug along the way to ensure the best gameplay experience like with 60FPS mode.
 
-## Why GideN64 is used
-GlideN64 is more mature and more accurate for rendering the game and has a very important feature
+## Why GLideN64 is used
+GLideN64 is more mature and more accurate for rendering the game and has a very important feature
 `framebuffer emulation` which is needed to render a lot of effects accurately like
 link on the pause screen and link's spin attack to name a few.
 it also supports `3-Point filtering` or also known as `tri-linear filtering` which is used to make the games textures look hardware accurate.
