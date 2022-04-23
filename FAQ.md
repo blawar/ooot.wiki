@@ -20,7 +20,7 @@ Please be very detailed and included images and videos if possible.
 To be as accurate as possible to the game while also adding [Features](https://github.com/blawar/ooot/wiki/Features) that can improve the game.
 We will not add Features without fixing every bug along the way to ensure the best gameplay experience like with 60FPS mode.
 
-## Why Giden64 is used
+## Why GideN64 is used
 GlideN64 is more mature and more accurate for rendering the game and has a very important feature
 `framebuffer emulation` which is needed to render a lot of effects accurately like
 link on the pause screen and link's spin attack to name a few.
@@ -62,3 +62,23 @@ some minor issues are :
 `The sky does not render fully`
 
 `Some textures do not render fully `
+
+## How to use Reshade with Proper Depth buffer support
+
+first you edit `GlideN64.ini` 
+
+next find these two lines
+
+`frameBufferEmulation\copyDepthToMainDepthBuffer=1`
+
+`frameBufferEmulation\copyDepthToRDRAM=2`
+
+make sure the top line is set to `1` to get depth working and just incase set the second line to `2` if it's not default already.
+
+you can now download `reshade` and point to `oot.exe`
+
+when it ask which `API` choose `opengl`
+
+and select all shaders.
+
+With depth buffer on you can use `RTGI` for Path tracing.
