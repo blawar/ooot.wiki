@@ -48,7 +48,7 @@ So plug and play!
 
 ## Why are some animations in 30FPS+ to Fast?
 This is due to the game timers and we are going through everything to make it work for all FPS modes
-so if you find an issue please report it as show above in where to report bugs.
+so if you find an issue please report it as shown above in where to report bugs.
 The more bugs you find the more we fix so join the [Discord ](https://github.com/blawar/ooot/wiki/Discord-for-support) and help out.
 
 ## How to use HD texture pack from OOT reloaded
