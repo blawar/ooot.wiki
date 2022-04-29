@@ -2,7 +2,30 @@
 
 You must get that on your own and please do not ask for that in the discord due to discord's TOS.
 
-[MattsCreative](http://www.youtube.com/channel/UCzoVL1aVjec7YKPeG59xKFg) has a great video tutorial on how to compile this project here: <https://youtu.be/swv1Tv-kjsU> and Compiling the dev branch to enable 30-120fps here https://www.youtube.com/watch?v=khiLvG3psPM
+[MattsCreative](http://www.youtube.com/channel/UCzoVL1aVjec7YKPeG59xKFg) has a great videos and tutorial on how to compile this project Below: 
+
+[How to Compile the OOT PC Port](https://youtu.be/swv1Tv-kjsU)
+
+[Compiling The dev branch for 30FPS - 60FPS and 120FPS](https://www.youtube.com/watch?v=khiLvG3psPM)
+
+[How to use OOT Builder](https://youtu.be/OeyCgO1kp0s)
+
+### The Easy Way OOT Builder
+
+Go here `https://github.com/nitrostemp/OOOT-HELPER-GUI/releases/`
+
+Grab the newest release and unzip it.
+
+Place Your rom next to the `OOOT GUI.exe`
+
+next run `OOOT GUI.exe` as Admin
+
+click `Install tools , clone and compile`
+
+![image](https://user-images.githubusercontent.com/84041391/165944600-97906db9-9d2e-4a18-a188-82247aa6604d.png)
+
+And enjoy the ride.
+
 
 ### Windows and Required Programs
 
