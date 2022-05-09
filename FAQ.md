@@ -90,3 +90,21 @@ when it ask which `API` choose `opengl`
 and select all shaders.
 
 With depth buffer on you can use `RTGI` for Path tracing.
+
+## Known 60FPS bugs
+
+*  `The tunnel to get to the sword is broken at 60FPS switch to 20FPS`
+
+*  `If you try and teach the scarecrow a song in Lake Hylia in 60fps, he does the dance and everything, then the camera freezes on him with link looking at him. Game became unplayable for me at this point.`
+
+*  `When using 60 FPS links walks over the chests in the house in kokiri forest instead of stopping in front of them.`
+
+*  Even if you walk as slowly as possible, he just hangs from the ledge, he's unable to climb the ladder.`
+
+*  `If you set the FPS at 30, 60, 120, or 240 before the Volvagia cutscene begins, the game will hardlock (or softlock? not sure which terminology is right, but you can't pause and you have to restart the game) at the end of the cutscene when Volvagia hides inside of her lava crater.`
+
+*  `If you fight the Lizalfos at 60 FPS there is a good chance they willl jump into the lava instead of onto another platform`
+
+* `Barinade crashes the game.`
+
+
