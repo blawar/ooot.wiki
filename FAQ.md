@@ -93,7 +93,7 @@ With depth buffer on you can use `RTGI` for Path tracing.
 
 ## Known 60FPS bugs
 
-*  `The tunnel to get to the sword is broken at 60FPS switch to 20FPS`
+*  `all tunnels are broken at 60FPS switch to 20FPS`
 
 *  `If you try and teach the scarecrow a song in Lake Hylia in 60fps, he does the dance and everything, then the camera freezes on him with link looking at him. Game became unplayable for me at this point.`
 
@@ -106,5 +106,17 @@ With depth buffer on you can use `RTGI` for Path tracing.
 *  `If you fight the Lizalfos at 60 FPS there is a good chance they willl jump into the lava instead of onto another platform`
 
 * `Barinade crashes the game.`
+
+* `The top mirror in Spirit Temple that allows Link to break the face of the statue to lead to the boss room doesn't work`
+
+* `no sound plays and enemies appear to be bugged`
+
+* `When you dump bugs, they will fall slowly.` [Video of the issue](https://user-images.githubusercontent.com/99471756/164592717-45851306-1a57-44e0-86c7-6f531c46d152.mp4)
+
+* `When you Z-Target and shield damage and then letting go of shield right away, it will freeze link until you use your sword.` [Video of the issue ](https://user-images.githubusercontent.com/99471756/164590572-22ca7337-346d-4cd8-81b1-14bf641fef37.mp4)
+
+* `60fps Z target camera pan not changing rotation to allow link to move across screen` [Video of the issue](https://user-images.githubusercontent.com/11097522/164146922-38118600-8cbd-4d87-ad05-4e8ae011c8c5.mp4)
+
+* `60 fps Koume and Kotake do too much damage and sometimes the mirror shield messes up`
 
 
