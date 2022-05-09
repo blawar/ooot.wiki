@@ -99,7 +99,7 @@ With depth buffer on you can use `RTGI` for Path tracing.
 
 *  `When using 60 FPS links walks over the chests in the house in kokiri forest instead of stopping in front of them.`
 
-*  Even if you walk as slowly as possible, he just hangs from the ledge, he's unable to climb the ladder.`
+*  `Even if you walk as slowly as possible, he just hangs from the ledge, he's unable to climb the ladder.`
 
 *  `If you set the FPS at 30, 60, 120, or 240 before the Volvagia cutscene begins, the game will hardlock (or softlock? not sure which terminology is right, but you can't pause and you have to restart the game) at the end of the cutscene when Volvagia hides inside of her lava crater.`
 
