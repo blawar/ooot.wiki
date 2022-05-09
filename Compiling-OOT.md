@@ -2,9 +2,13 @@
 
 You must get that on your own and please do not ask for that in the discord due to discord's TOS.
 
-PAL 1.0 MD5 `9526b263b60577d8ed22fb7a33c2facd`
+PAL 1.0 MD5 
 
-EUR MQD MD5 `f0b7f35375f9cc8ca1b2d59d78e35405`
+`9526b263b60577d8ed22fb7a33c2facd`
+
+EUR MQD MD5 
+
+`f0b7f35375f9cc8ca1b2d59d78e35405`
 
 [MattsCreative](http://www.youtube.com/channel/UCzoVL1aVjec7YKPeG59xKFg) has a great videos and tutorial on how to compile this project Below: 
 
