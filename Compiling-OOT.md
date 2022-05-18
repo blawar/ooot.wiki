@@ -10,13 +10,11 @@ EUR MQD MD5
 
 `f0b7f35375f9cc8ca1b2d59d78e35405`
 
-[MattsCreative](http://www.youtube.com/channel/UCzoVL1aVjec7YKPeG59xKFg) has a great videos and tutorial on how to compile this project Below: 
-
-[How to Compile the OOT PC Port](https://youtu.be/swv1Tv-kjsU)
+[MattsCreative](https://youtu.be/k1fjHLU9gGU) has a great videos and tutorial on how to compile this project Below: 
 
 [Compiling The dev branch for 30FPS - 60FPS and 120FPS](https://www.youtube.com/watch?v=khiLvG3psPM)
 
-[How to use OOT Builder](https://youtu.be/OeyCgO1kp0s)
+[How to use OOT Builder](https://youtu.be/pZi0r6g3YJ8)
 
 ### The Easy Way OOT Builder
 
@@ -30,7 +28,7 @@ next run `OOOT GUI.exe` as Admin
 
 click `Install tools , clone and compile`
 
-![image](https://user-images.githubusercontent.com/84041391/165944600-97906db9-9d2e-4a18-a188-82247aa6604d.png)
+![image](https://user-images.githubusercontent.com/84041391/169138316-9abebef8-df20-4621-b36d-c68e8383cee7.png)
 
 And enjoy the ride.
 
