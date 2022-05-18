@@ -65,6 +65,16 @@ next you unzip and take the `.HTS` and place it next to oot.exe
 
 ![image](https://user-images.githubusercontent.com/84041391/164864500-3681c032-d98e-4be9-b118-1e1f242bea94.png)
 
+Next head into the GlideN64.ini and change to the Following
+
+`textureFilter\txEnhancedTextureFileStorage=1`
+
+ to 
+
+`textureFilter\txEnhancedTextureFileStorage=0`
+
+ This should allow you to load .htc texture packs
+
 some minor issues are : 
 
 `The sky does not render fully`
