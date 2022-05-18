@@ -129,4 +129,138 @@ With depth buffer on you can use `RTGI` for Path tracing.
 
 * `60 fps Koume and Kotake do too much damage and sometimes the mirror shield messes up`
 
+## Config options and Descriptions
+
+This information is thanks to Amaro from discord!
+
+Camera options (camera section)
+
+`disableDistanceClip`
+
+When set to true, disables optimization and graphics clipping when models are distanced from the camera.
+
+`useClassicCamera`
+
+When set to true, enables the classic camera, and disables double-stick/twin-stick or mouse camera controls.
+
+Cheat options (cheats section)
+
+`invincible`
+
+When set to true, makes you unable to take any damage in the game.
+
+`speed`
+
+Sets the speed of the game.
+
+`blindGerudoGuards`
+
+When set to true, makes the Gerudo guards unable to see you.
+
+
+Control options (controls section)
+
+`mousexInvert`
+
+When set to true, inverts the mouse X-axis.
+
+`mouseyInvert`
+
+When set to true, inverts the mouse Y axis.
+
+`cButtonsOnRightStick`
+
+When set to true, sets the right stick to C-Buttons.
+
+`enableGyro`
+
+when set to true enables gyro.
+
+`useXInput`
+
+when set to true let's you use xinput instead of SDL2
+
+`useDInput`
+
+When set to true let's you use Dinput instead of SDL2
+
+Game options (game section)
+
+`graphicsEnabled`
+
+When set to True you can see things rendering!
+
+`audioEnabled`
+
+When set to false, it should disable the game audio, but it doesn't work for now.
+
+`fullscreen`
+
+Sets whether the fullscreen option is enabled by default when running the game, the value can be toggled if F10 is pressed.
+
+mirror
+???
+
+`blindOwl`
+
+When set to true, Kaepora Gaebora will not talk to you no matter what.
+
+`recordTas`
+
+When set to true, the game will record a TAS file.
+
+forceMouse
+
+`enableExtendedOptionsMenu`
+
+When set to false, disables the extended options screen in the pause menu.
+
+`enableDebugLevelSelect`
+
+When set to true, it allows you to select the level at the start of the game in the first slot.
+
+Once enabled, you can press `F5` to display the debug level select screen.
+
+pauseExitInputClearFrames
+
+`textScrollSpeed`
+
+Makes the text speed go faster
+
+`fastForwardSpeed`
+
+means you can make the game fast forward.
+
+`language`
+
+Changes the language of the game, available values:
+
+`en: English`
+`de: German - Deutsch`
+`fr: French - français`
+
+The language can also be changed with F9.
+
+
+`framerate`
+
+Sets the FPS at which the game runs, available values:
+
+`20: Original framerate`
+`30: 1.5 times the original framerate`
+`60: 3 times the original framerate`
+`120: 6 times the original framerate`
+
+The framerate can also be decreased with `F7`, and increased with `F8`.
+
+
+Video options (Video section)
+
+`fullscreenWidth`
+
+Sets the fullscreen width in pixels.
+
+`fullscreenHeight`
+
+Sets the fullscreen height in pixels.
 
