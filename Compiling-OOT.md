@@ -2,6 +2,10 @@
 
 You must get that on your own and please do not ask for that in the discord due to discord's TOS.
 
+You can compare the MD5 at the site below.
+
+https://www.romhacking.net/hash/
+
 PAL 1.0 MD5 
 
 `9526b263b60577d8ed22fb7a33c2facd`
