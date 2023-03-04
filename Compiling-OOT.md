@@ -48,7 +48,7 @@ Step one install all required Programs below
 
 [Git](https://git-scm.com/) **Choose x64 Build and Use the git bash to clone the repo and to run setup.py**
 
-[Visual Studio Community 2022](https://visualstudio.microsoft.com/vs/community/) **During setup click C++ development**
+[Visual Studio Community 2019](https://my.visualstudio.com/Downloads?q=visual%20studio%202019&wt.mc_id=o~msft~vscom~older-downloads) **During setup click C++ development**
 ![vcc](https://user-images.githubusercontent.com/84041391/163289227-6fdfd616-edeb-4314-b29c-9a5ed50aa1c5.png)
 
 
