@@ -126,7 +126,11 @@ python setup.py -b EUR_MQD
 Open `OOT.sln`, you will find this in `\ooot\vs` 
 ![sln](https://user-images.githubusercontent.com/84041391/163309469-165d0695-bbac-4838-ab1e-c09b29ccfb8f.png)
 
+make sure `Debug - Win32** or **Release - Win32` is selected, then hit build.
 
+Next Right click AziAudio and Build
+
+![image](https://github.com/blawar/ooot/assets/84041391/c61a2d25-35eb-4ab3-ae53-9635ea4b8878)
 
 make sure `Debug - Win32** or **Release - Win32` is selected, then hit build.
 
